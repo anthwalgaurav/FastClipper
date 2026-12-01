@@ -1,6 +1,6 @@
 {
-  "version": "1.17.8",
-  "url": "https://github.com/anthwalgaurav/FastClipper/releases/download/v1.17.8/FastClipper.zip",
+  "version": "1.17.9",
+  "url": "https://github.com/anthwalgaurav/FastClipper/releases/download/v1.17.9/FastClipper.zip",
   "sha256": "",
-  "notes": "Caption Sizing Fixed"
+  "notes": "FIXED BUGS Added New Project option"
 }
